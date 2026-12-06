@@ -1,5 +1,8 @@
 # AUREON FM
 
+<img width="1276" height="977" alt="Знімок екрана 2026-12-06 143122" src="https://github.com/user-attachments/assets/e3be2c1d-5386-4b77-addb-176441c8f239" />
+
+
 [English](README.md) | **Українська**
 
 **AUREON FM** — сучасний двопанельний файловий менеджер для Windows, написаний на C# (WinForms). Поєднує швидкість класичних консольних менеджерів (у стилі Far Manager) із сучасним темним інтерфейсом та акцентним підсвічуванням.
