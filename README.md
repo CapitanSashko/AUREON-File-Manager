@@ -1,5 +1,8 @@
 # AUREON FM
 
+<img width="1276" height="977" alt="Знімок екрана 2026-12-06 143122" src="https://github.com/user-attachments/assets/87bbf3d7-6f4f-4a44-b97b-8ae8f1a6555b" />
+
+
 **English** | [Українська](https://github.com/CapitanSashko/AUREON-File-Manager/blob/main/Explorer/README.uk.md)
 
 **AUREON FM** is a modern, fast dual-pane file manager for Windows built with C# and WinForms, inspired by classic orthodox file managers (like Far Manager) and adapted to a sleek dark/accented visual style.
