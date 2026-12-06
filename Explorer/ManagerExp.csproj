@@ -1,0 +1,44 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<Nullable>disable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<ApplicationIcon>icon.ico</ApplicationIcon>
+		<ApplicationManifest>app.manifest</ApplicationManifest>
+		<EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+
+		<!-- Авторство та метадані збірки -->
+		<AssemblyName>AureonFM</AssemblyName>
+		<Product>AUREON FM</Product>
+		<AssemblyTitle>AUREON FM — Файловий менеджер</AssemblyTitle>
+		<Description>Двопанельний файловий менеджер із підтримкою SFTP, SSH-терміналу та мережевих пристроїв</Description>
+		<Authors>Oleksandr Echkenko</Authors>
+		<Company>CapitanSashko Company</Company>
+		<Copyright>Copyright © 2026 CapitanSashko</Copyright>
+		<Version>1.0.0</Version>
+		<AssemblyVersion>1.0.0.0</AssemblyVersion>
+		<FileVersion>1.0.0.0</FileVersion>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Content Include="icon.ico" />
+		<EmbeddedResource Include="icon.ico" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="SSH.NET" Version="2024.2.0" />
+		<PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<EditorConfigFiles Remove="D:\KhNUIA\Explorer\Explorer\.editorconfig" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="D:\KhNUIA\Explorer\Explorer\.editorconfig" />
+	</ItemGroup>
+
+</Project>
